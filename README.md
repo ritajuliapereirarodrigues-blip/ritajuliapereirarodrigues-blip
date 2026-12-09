@@ -6,21 +6,12 @@
 🚀 Em desenvolvimento na área de programação e tecnologia.
 
 📚 Desenvolvimento Web
-💻 Front-end
-- HTML5
-- CSS3
-- JavaScript
+💻 Front-end      ⚙️ Back-end        🗄️ Banco de dados        
+- HTML5             - PHP                - MySQL
+- CSS3              - Python             - SQL
+- JavaScript        
 
-⚙️ Back-end
-- PHP
-- Java (em aprendizado)
-- Python (em aprendizado)
-
-🗄️ Banco de dados
-- MySQL
-- SQL
--
-🌱 Próximos passos: Java / cyber segurity.
+🌱 Próximos passos: Cursando -Java / cybersecurity.
 
 ### 🛠️ Tecnologias e ferramentas
 
