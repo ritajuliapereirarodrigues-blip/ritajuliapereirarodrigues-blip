@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Olá! Eu sou a Julia Maia 👋
+# Olá! Eu sou a Rita Julia  👋
 
 💻 Análise e Desenvolvimento de Sistemas.
 
