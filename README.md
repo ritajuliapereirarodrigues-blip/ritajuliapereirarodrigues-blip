@@ -1,16 +1,42 @@
 ## Hi there 👋
+# Olá! Eu sou a Julia Maia 👋
 
-<!--
-**ritajuliapereirarodrigues-blip/ritajuliapereirarodrigues-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Análise e Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+🚀 Em desenvolvimento na área de programação e tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Desenvolvimento Web
+💻 Front-end
+- HTML5
+- CSS3
+- JavaScript
+
+⚙️ Back-end
+- PHP
+- Java (em aprendizado)
+- Python (em aprendizado)
+
+🗄️ Banco de dados
+- MySQL
+- SQL
+-
+🌱 Próximos passos: Java / cyber segurity.
+
+### 🛠️ Tecnologias e ferramentas
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### 📌 Projetos
+
+Confira meus projetos e minha evolução na programação!
+
+🌐 Portfólio:
+https://
+
+### 📫 Contato
+
+Entre em contato comigo pelo GitHub!
